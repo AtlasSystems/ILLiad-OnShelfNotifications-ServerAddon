@@ -1,7 +1,7 @@
 <Configuration>
   <Name>On Shelf Notifications</Name>
   <Author>Atlas Systems, Inc.</Author>
-  <Version>1.0.1</Version>
+  <Version>1.0.2</Version>
   <Active>true</Active>
   <Type>Server</Type>
   <Description>Sends notifications for requests in Customer Notified via E-Mail at regular intervals to remind patrons that they have items waiting to be picked up.</Description>
@@ -16,7 +16,7 @@
       <Description>Name of the email template to send for items marked as library use only. Leave this setting blank to send the same e-mail for all items.</Description>
     </Setting>
     <Setting name="NotificationTime" value="" type="string">
-      <Description>Time of day that notifications are to be sent in 24-hour time format. For example, 2:30 PM would be 1430, and 10:00 AM would be 1000. Depending on your SystemManagerAddonInterval customization key, notifications may not be sent at exactly this time.</Description>
+      <Description>Time of day that notifications are to be sent in 24-hour time format. For example, 2:30 PM would be 1430, and 8:00 AM would be 0800. Depending on your SystemManagerAddonInterval customization key, notifications may not be sent at exactly this time.</Description>
     </Setting>
     <Setting name="NotificationDaysOfWeek" value="" type="string">
       <Description>Comma-separated list of days of the week that notifications are to be sent. Do not abbreviate day names.</Description>
